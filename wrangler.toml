@@ -1,0 +1,6 @@
+name = "karyonailabs-guides"
+compatibility_date = "2025-09-27"
+workers_dev = true
+
+[assets]
+directory = "./public"

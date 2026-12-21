@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karyon AI Labs — Guides</title>
+<meta name="description" content="Free AI tools, open-source alternatives and step-by-step setup guides from Karyon AI Labs.">
+<style>
+:root{--bg:#0b0d10;--card:#14181d;--line:#232a32;--text:#f2f0eb;--muted:#a7adb8;--amber:#e8a33d;--amber2:#c77414}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a1e0d 0,transparent 60%),var(--bg);color:var(--text)}
+a{color:inherit;text-decoration:none}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,13,16,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.04em}.logo span{color:var(--amber)}
+.nav a{color:var(--muted);font-size:14px;margin-left:20px}.nav a:hover{color:var(--text)}
+.hero{padding:72px 0 36px}.eyebrow{color:var(--amber);font-weight:700;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.05;margin:14px 0}
+.hero p{color:var(--muted);font-size:18px;max-width:640px;line-height:1.6}
+.cta{display:inline-block;background:var(--amber);color:#161006;font-weight:800;padding:14px 22px;border-radius:12px;margin-top:10px}
+.cta:hover{background:#f2b355}
+.search{width:100%;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;margin:28px 0 8px;outline:none}
+.search:focus{border-color:var(--amber)}
+h2{margin:44px 0 16px;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:#3a3325}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);background:rgba(232,163,61,.12);padding:5px 9px;border-radius:999px}
+.card h3{margin:12px 0 8px;font-size:18px;line-height:1.35}
+.card p{color:var(--muted);line-height:1.55;margin:0 0 14px;font-size:14px}
+.open{font-weight:700;color:var(--amber);font-size:14px}
+.soon{color:var(--muted);font-size:14px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;color:var(--muted);font-size:14px}
+.empty{display:none;color:var(--muted);padding:24px 0}
+@media(max-width:640px){.nav a{margin-left:12px}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="https://karyonailabs.org">KARYON <span>AI LABS</span></a>
+<nav><a href="https://karyonailabs.org">Home</a><a href="https://www.instagram.com/karyonailabs">Instagram</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Guides</div>
+<h1>Free AI &amp; Dev Tools,<br>step by step.</h1>
+<p>Every free AI tool, open-source alternative and setup guide from our reels — organized cleanly, in English, with zero duplicate links.</p>
+<a class="cta" href="https://karyonailabs.notion.site/Karyon-AI-Labs-Free-AI-Dev-Tools-Hub-424e98f11b2f80a5bef2fec8ff4883ba">Open the full Guides Hub →</a>
+<input class="search" id="q" type="search" placeholder="Search guides… e.g. Voicebox, agent, game">
+<div class="empty" id="empty">No guide matches that search yet.</div>
+</section>
+
+<h2>7 Days, 7 Open-Source AI Alternatives</h2>
+<div class="grid" id="grid1"></div>
+
+<h2>Breaking AI Launches &amp; Agent Tools</h2>
+<div class="grid" id="grid2"></div>
+</main>
+<footer><div class="wrap">Karyon AI Labs · Guides live in the Notion hub and open from each card. · <a href="https://karyonailabs.org" style="color:var(--amber)">karyonailabs.org</a></div></footer>
+<script>
+const HUB="https://karyonailabs.notion.site/Karyon-AI-Labs-Free-AI-Dev-Tools-Hub-424e98f11b2f80a5bef2fec8ff4883ba";
+const series=[
+["Day 1","Voicebox","Free offline alternative to ElevenLabs & WisprFlow.",true],
+["Day 2","Onlook 2.0","Free open-source alternative to Lovable, v0 & Figma.",true],
+["Day 3","WanGP","Open-source alternative to Sora, Kling & Runway.",false],
+["Day 4","SurfSense","Open-source alternative to NotebookLM & Perplexity Pro.",false],
+["Day 5","Qwen-Image-2.1","Open-source alternative to Midjourney.",false],
+["Day 6","Meetily","Open-source alternative to Granola & Otter.",false],
+["Day 7","PersoDub","Open-source alternative to HeyGen & Rask.",false]];
+const launches=[
+["Nov 28","OpenGame","Turn Claude Code, Cursor & Codex into a 2D/3D game studio.",true],
+["Nov 27","openset-llm","Run a 27B AI model on plain CPU with 8 GB RAM, no GPU.",true],
+["Nov 26","Pydantic Pax","Free open-source terminal AI coding agent.",true],
+["Nov 25","Claude Artifacts “Install as App”","Turn any Claude prompt into a Mac/Windows app.",true],
+["Nov 25","Anthropic Claude Ship","AI PR review, auto-fix & approvals for GitHub.",true],
+["Nov 23","Mobile Harness APK","Run Claude Code & Google Antigravity on Android.",true]];
+function card([tag,title,desc,live]){
+ const el=document.createElement(live?"a":"div");el.className="card";el.dataset.search=(tag+" "+title+" "+desc).toLowerCase();
+ if(live)el.href=HUB;
+ el.innerHTML=`<span class="tag">${tag}</span><h3>${title}</h3><p>${desc}</p>`+(live?`<span class="open">Open guide →</span>`:`<span class="soon">Coming soon</span>`);
+ return el;}
+series.forEach(x=>grid1.append(card(x)));launches.forEach(x=>grid2.append(card(x)));
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();let n=0;
+ document.querySelectorAll(".card").forEach(c=>{const show=!v||c.dataset.search.includes(v);c.style.display=show?"":"none";if(show)n++});
+ empty.style.display=n?"none":"block";});
+</script>
+</body>
+</html>
