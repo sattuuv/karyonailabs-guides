@@ -1,7 +1,7 @@
 # Karyon AI Labs — Guides
 
 Static English guides site for **guides.karyonailabs.org**.
-Guide content lives in the Notion hub; cards link there.
+Each card links to its own Google Doc guide (not Notion).
 
 ## Deploy (Cloudflare Workers static assets)
 - No build command needed. Deploy command: `npx wrangler deploy`
@@ -9,4 +9,7 @@ Guide content lives in the Notion hub; cards link there.
 - Custom domain: `guides.karyonailabs.org` (remove any redirect rule for that hostname first)
 
 ## Edit guides
-Edit the `series` / `launches` lists in `public/index.html`.
+Edit the `guides` array in `public/index.html` (newest first). Each entry is
+`{title, date, url}` where `url` is that guide's own Google Doc link.
+Add a new entry for every published reel guide so the page does not go stale
+(local copy last checked 2026-12-30: 43 guides, newest dated 2026-12-20).
